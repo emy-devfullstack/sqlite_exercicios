@@ -1,0 +1,1 @@
+SELECT nome FROM funcionarios WHERE departamento = 'Vendas';

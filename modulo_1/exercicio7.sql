@@ -1,0 +1,1 @@
+DELETE FROM funcionarios WHERE salario < 4000;

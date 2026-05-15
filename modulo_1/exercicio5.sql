@@ -1,0 +1,1 @@
+SELECT DISTINCT departamento FROM funcionarios;

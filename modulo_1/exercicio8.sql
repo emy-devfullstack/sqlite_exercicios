@@ -1,0 +1,1 @@
+SELECT nome, salario FROM funcionarios WHERE departamento = 'Vendas' AND salario >= 6000;
